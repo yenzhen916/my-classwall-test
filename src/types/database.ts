@@ -11,3 +11,14 @@ export type Answer = {
   content: string;
   created_at: string;
 };
+
+export type Place = {
+  id: string;
+  name: string;
+  address: string;
+  latitude: string; // numeric stored as string from Supabase
+  longitude: string;
+  rating_sum: number;
+  rating_count: number;
+  created_at: string;
+};
